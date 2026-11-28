@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied launch value</title>
+<meta name="description" content="A launch radar over a sealed DefiLlama snapshot: every protocol that records no token yet, screened, ranked by implied value, with a farm plan for each.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Token Radar</h1>
+        <p class="brand-sub">Pre-token protocols, ranked by implied launch value</p>
+      </div>
+    </div>
+    <div class="top-meta">
+      <span class="badge" id="modelBadge">model —</span>
+      <span class="meta-line" id="snapMeta">snapshot —</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <nav class="tabs" id="tabs" aria-label="Views">
+      <a href="#/board" data-tab="board">Ranked board</a>
+      <a href="#/live" data-tab="live">Live tokens</a>
+      <a href="#/screened" data-tab="screened">Screened out</a>
+      <a href="#/method" data-tab="method">Method &amp; coverage</a>
+    </nav>
+    <div class="counts" id="counts" aria-label="Coverage counts"></div>
+  </div>
+</header>
+<main class="wrap" id="app" tabindex="-1" aria-busy="true">
+  <p class="loading">Loading the radar…</p>
+</main>
+<footer class="wrap foot">
+  <p>An implied value is this radar's own claim: what a token would be worth if the protocol's record stayed as it is. It is not a prediction that a token will be issued. Every figure on this page derives from the sealed snapshot alone and can be recomputed from it.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
